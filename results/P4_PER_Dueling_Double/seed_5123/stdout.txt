@@ -1,0 +1,3159 @@
+[P4_PER_Dueling_Double seed=5123] starting: steps=200000 threads=1 device=cpu
+Using cpu device
+Wrapping the env in a DummyVecEnv.
+----------------------------------
+| eval/               |          |
+|    mean_ep_length   | 500      |
+|    mean_reward      | -500     |
+| rollout/            |          |
+|    exploration_rate | 0.953    |
+| time/               |          |
+|    total_timesteps  | 5000     |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 500      |
+|    ep_rew_mean      | -500     |
+|    exploration_rate | 0.952    |
+| time/               |          |
+|    episodes         | 10       |
+|    fps              | 789      |
+|    time_elapsed     | 6        |
+|    total_timesteps  | 5000     |
+----------------------------------
+----------------------------------
+| eval/               |          |
+|    mean_ep_length   | 500      |
+|    mean_reward      | -500     |
+| rollout/            |          |
+|    exploration_rate | 0.905    |
+| time/               |          |
+|    total_timesteps  | 10000    |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 500      |
+|    ep_rew_mean      | -500     |
+|    exploration_rate | 0.905    |
+| time/               |          |
+|    episodes         | 20       |
+|    fps              | 630      |
+|    time_elapsed     | 15       |
+|    total_timesteps  | 10000    |
+----------------------------------
+----------------------------------
+| eval/               |          |
+|    mean_ep_length   | 372      |
+|    mean_reward      | -372     |
+| rollout/            |          |
+|    exploration_rate | 0.858    |
+| time/               |          |
+|    total_timesteps  | 15000    |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.00979  |
+|    n_updates        | 4999     |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 500      |
+|    ep_rew_mean      | -500     |
+|    exploration_rate | 0.858    |
+| time/               |          |
+|    episodes         | 30       |
+|    fps              | 348      |
+|    time_elapsed     | 43       |
+|    total_timesteps  | 15000    |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 489      |
+|    ep_rew_mean      | -489     |
+|    exploration_rate | 0.814    |
+| time/               |          |
+|    episodes         | 40       |
+|    fps              | 306      |
+|    time_elapsed     | 63       |
+|    total_timesteps  | 19556    |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.0177   |
+|    n_updates        | 9555     |
+----------------------------------
+----------------------------------
+| eval/               |          |
+|    mean_ep_length   | 87       |
+|    mean_reward      | -86      |
+| rollout/            |          |
+|    exploration_rate | 0.81     |
+| time/               |          |
+|    total_timesteps  | 20000    |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.0471   |
+|    n_updates        | 9999     |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 463      |
+|    ep_rew_mean      | -463     |
+|    exploration_rate | 0.78     |
+| time/               |          |
+|    episodes         | 50       |
+|    fps              | 296      |
+|    time_elapsed     | 78       |
+|    total_timesteps  | 23172    |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.0884   |
+|    n_updates        | 13171    |
+----------------------------------
+----------------------------------
+| eval/               |          |
+|    mean_ep_length   | 87       |
+|    mean_reward      | -86      |
+| rollout/            |          |
+|    exploration_rate | 0.763    |
+| time/               |          |
+|    total_timesteps  | 25000    |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.303    |
+|    n_updates        | 14999    |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 434      |
+|    ep_rew_mean      | -433     |
+|    exploration_rate | 0.753    |
+| time/               |          |
+|    episodes         | 60       |
+|    fps              | 280      |
+|    time_elapsed     | 92       |
+|    total_timesteps  | 26012    |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.0902   |
+|    n_updates        | 16011    |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 413      |
+|    ep_rew_mean      | -413     |
+|    exploration_rate | 0.725    |
+| time/               |          |
+|    episodes         | 70       |
+|    fps              | 270      |
+|    time_elapsed     | 106      |
+|    total_timesteps  | 28925    |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.129    |
+|    n_updates        | 18924    |
+----------------------------------
+----------------------------------
+| eval/               |          |
+|    mean_ep_length   | 312      |
+|    mean_reward      | -312     |
+| rollout/            |          |
+|    exploration_rate | 0.715    |
+| time/               |          |
+|    total_timesteps  | 30000    |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.127    |
+|    n_updates        | 19999    |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 397      |
+|    ep_rew_mean      | -396     |
+|    exploration_rate | 0.698    |
+| time/               |          |
+|    episodes         | 80       |
+|    fps              | 254      |
+|    time_elapsed     | 124      |
+|    total_timesteps  | 31756    |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.355    |
+|    n_updates        | 21755    |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 377      |
+|    ep_rew_mean      | -377     |
+|    exploration_rate | 0.677    |
+| time/               |          |
+|    episodes         | 90       |
+|    fps              | 250      |
+|    time_elapsed     | 135      |
+|    total_timesteps  | 33950    |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.136    |
+|    n_updates        | 23949    |
+----------------------------------
+----------------------------------
+| eval/               |          |
+|    mean_ep_length   | 91.1     |
+|    mean_reward      | -90.1    |
+| rollout/            |          |
+|    exploration_rate | 0.668    |
+| time/               |          |
+|    total_timesteps  | 35000    |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.33     |
+|    n_updates        | 24999    |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 360      |
+|    ep_rew_mean      | -359     |
+|    exploration_rate | 0.658    |
+| time/               |          |
+|    episodes         | 100      |
+|    fps              | 244      |
+|    time_elapsed     | 147      |
+|    total_timesteps  | 35974    |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.514    |
+|    n_updates        | 25973    |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 328      |
+|    ep_rew_mean      | -328     |
+|    exploration_rate | 0.64     |
+| time/               |          |
+|    episodes         | 110      |
+|    fps              | 241      |
+|    time_elapsed     | 156      |
+|    total_timesteps  | 37846    |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.283    |
+|    n_updates        | 27845    |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 297      |
+|    ep_rew_mean      | -297     |
+|    exploration_rate | 0.622    |
+| time/               |          |
+|    episodes         | 120      |
+|    fps              | 238      |
+|    time_elapsed     | 166      |
+|    total_timesteps  | 39739    |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.891    |
+|    n_updates        | 29738    |
+----------------------------------
+----------------------------------
+| eval/               |          |
+|    mean_ep_length   | 85.5     |
+|    mean_reward      | -84.5    |
+| rollout/            |          |
+|    exploration_rate | 0.62     |
+| time/               |          |
+|    total_timesteps  | 40000    |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.739    |
+|    n_updates        | 29999    |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 269      |
+|    ep_rew_mean      | -268     |
+|    exploration_rate | 0.602    |
+| time/               |          |
+|    episodes         | 130      |
+|    fps              | 234      |
+|    time_elapsed     | 178      |
+|    total_timesteps  | 41854    |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.452    |
+|    n_updates        | 31853    |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 242      |
+|    ep_rew_mean      | -241     |
+|    exploration_rate | 0.584    |
+| time/               |          |
+|    episodes         | 140      |
+|    fps              | 231      |
+|    time_elapsed     | 188      |
+|    total_timesteps  | 43739    |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.404    |
+|    n_updates        | 33738    |
+----------------------------------
+----------------------------------
+| eval/               |          |
+|    mean_ep_length   | 91.2     |
+|    mean_reward      | -90.2    |
+| rollout/            |          |
+|    exploration_rate | 0.573    |
+| time/               |          |
+|    total_timesteps  | 45000    |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 1.35     |
+|    n_updates        | 34999    |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 223      |
+|    ep_rew_mean      | -222     |
+|    exploration_rate | 0.568    |
+| time/               |          |
+|    episodes         | 150      |
+|    fps              | 228      |
+|    time_elapsed     | 198      |
+|    total_timesteps  | 45434    |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.712    |
+|    n_updates        | 35433    |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 210      |
+|    ep_rew_mean      | -209     |
+|    exploration_rate | 0.553    |
+| time/               |          |
+|    episodes         | 160      |
+|    fps              | 227      |
+|    time_elapsed     | 207      |
+|    total_timesteps  | 47027    |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.61     |
+|    n_updates        | 37026    |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 198      |
+|    ep_rew_mean      | -197     |
+|    exploration_rate | 0.537    |
+| time/               |          |
+|    episodes         | 170      |
+|    fps              | 225      |
+|    time_elapsed     | 215      |
+|    total_timesteps  | 48687    |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.829    |
+|    n_updates        | 38686    |
+----------------------------------
+----------------------------------
+| eval/               |          |
+|    mean_ep_length   | 100      |
+|    mean_reward      | -99      |
+| rollout/            |          |
+|    exploration_rate | 0.525    |
+| time/               |          |
+|    total_timesteps  | 50000    |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.849    |
+|    n_updates        | 39999    |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 187      |
+|    ep_rew_mean      | -186     |
+|    exploration_rate | 0.521    |
+| time/               |          |
+|    episodes         | 180      |
+|    fps              | 222      |
+|    time_elapsed     | 226      |
+|    total_timesteps  | 50407    |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.614    |
+|    n_updates        | 40406    |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 182      |
+|    ep_rew_mean      | -181     |
+|    exploration_rate | 0.504    |
+| time/               |          |
+|    episodes         | 190      |
+|    fps              | 221      |
+|    time_elapsed     | 235      |
+|    total_timesteps  | 52188    |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.764    |
+|    n_updates        | 42187    |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 179      |
+|    ep_rew_mean      | -178     |
+|    exploration_rate | 0.488    |
+| time/               |          |
+|    episodes         | 200      |
+|    fps              | 221      |
+|    time_elapsed     | 242      |
+|    total_timesteps  | 53890    |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.383    |
+|    n_updates        | 43889    |
+----------------------------------
+----------------------------------
+| eval/               |          |
+|    mean_ep_length   | 91.8     |
+|    mean_reward      | -90.8    |
+| rollout/            |          |
+|    exploration_rate | 0.478    |
+| time/               |          |
+|    total_timesteps  | 55000    |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.684    |
+|    n_updates        | 44999    |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 175      |
+|    ep_rew_mean      | -174     |
+|    exploration_rate | 0.474    |
+| time/               |          |
+|    episodes         | 210      |
+|    fps              | 222      |
+|    time_elapsed     | 248      |
+|    total_timesteps  | 55353    |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.301    |
+|    n_updates        | 45352    |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 173      |
+|    ep_rew_mean      | -172     |
+|    exploration_rate | 0.458    |
+| time/               |          |
+|    episodes         | 220      |
+|    fps              | 224      |
+|    time_elapsed     | 254      |
+|    total_timesteps  | 57062    |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.191    |
+|    n_updates        | 47061    |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 169      |
+|    ep_rew_mean      | -168     |
+|    exploration_rate | 0.442    |
+| time/               |          |
+|    episodes         | 230      |
+|    fps              | 225      |
+|    time_elapsed     | 260      |
+|    total_timesteps  | 58733    |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.549    |
+|    n_updates        | 48732    |
+----------------------------------
+----------------------------------
+| eval/               |          |
+|    mean_ep_length   | 100      |
+|    mean_reward      | -99.1    |
+| rollout/            |          |
+|    exploration_rate | 0.43     |
+| time/               |          |
+|    total_timesteps  | 60000    |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.302    |
+|    n_updates        | 49999    |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 166      |
+|    ep_rew_mean      | -165     |
+|    exploration_rate | 0.427    |
+| time/               |          |
+|    episodes         | 240      |
+|    fps              | 226      |
+|    time_elapsed     | 266      |
+|    total_timesteps  | 60360    |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.137    |
+|    n_updates        | 50359    |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 165      |
+|    ep_rew_mean      | -164     |
+|    exploration_rate | 0.412    |
+| time/               |          |
+|    episodes         | 250      |
+|    fps              | 227      |
+|    time_elapsed     | 272      |
+|    total_timesteps  | 61938    |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.238    |
+|    n_updates        | 51937    |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 163      |
+|    ep_rew_mean      | -162     |
+|    exploration_rate | 0.398    |
+| time/               |          |
+|    episodes         | 260      |
+|    fps              | 228      |
+|    time_elapsed     | 277      |
+|    total_timesteps  | 63360    |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.334    |
+|    n_updates        | 53359    |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 161      |
+|    ep_rew_mean      | -160     |
+|    exploration_rate | 0.385    |
+| time/               |          |
+|    episodes         | 270      |
+|    fps              | 229      |
+|    time_elapsed     | 281      |
+|    total_timesteps  | 64740    |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.374    |
+|    n_updates        | 54739    |
+----------------------------------
+----------------------------------
+| eval/               |          |
+|    mean_ep_length   | 92       |
+|    mean_reward      | -91      |
+| rollout/            |          |
+|    exploration_rate | 0.383    |
+| time/               |          |
+|    total_timesteps  | 65000    |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.144    |
+|    n_updates        | 54999    |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 157      |
+|    ep_rew_mean      | -156     |
+|    exploration_rate | 0.372    |
+| time/               |          |
+|    episodes         | 280      |
+|    fps              | 228      |
+|    time_elapsed     | 289      |
+|    total_timesteps  | 66102    |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.295    |
+|    n_updates        | 56101    |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 157      |
+|    ep_rew_mean      | -156     |
+|    exploration_rate | 0.355    |
+| time/               |          |
+|    episodes         | 290      |
+|    fps              | 227      |
+|    time_elapsed     | 299      |
+|    total_timesteps  | 67900    |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.191    |
+|    n_updates        | 57899    |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 153      |
+|    ep_rew_mean      | -152     |
+|    exploration_rate | 0.343    |
+| time/               |          |
+|    episodes         | 300      |
+|    fps              | 226      |
+|    time_elapsed     | 306      |
+|    total_timesteps  | 69190    |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.383    |
+|    n_updates        | 59189    |
+----------------------------------
+----------------------------------
+| eval/               |          |
+|    mean_ep_length   | 86.8     |
+|    mean_reward      | -85.8    |
+| rollout/            |          |
+|    exploration_rate | 0.335    |
+| time/               |          |
+|    total_timesteps  | 70000    |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.146    |
+|    n_updates        | 59999    |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 150      |
+|    ep_rew_mean      | -149     |
+|    exploration_rate | 0.332    |
+| time/               |          |
+|    episodes         | 310      |
+|    fps              | 224      |
+|    time_elapsed     | 313      |
+|    total_timesteps  | 70325    |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.312    |
+|    n_updates        | 60324    |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 147      |
+|    ep_rew_mean      | -146     |
+|    exploration_rate | 0.318    |
+| time/               |          |
+|    episodes         | 320      |
+|    fps              | 223      |
+|    time_elapsed     | 321      |
+|    total_timesteps  | 71745    |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.115    |
+|    n_updates        | 61744    |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 145      |
+|    ep_rew_mean      | -144     |
+|    exploration_rate | 0.305    |
+| time/               |          |
+|    episodes         | 330      |
+|    fps              | 222      |
+|    time_elapsed     | 328      |
+|    total_timesteps  | 73203    |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.116    |
+|    n_updates        | 63202    |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 141      |
+|    ep_rew_mean      | -140     |
+|    exploration_rate | 0.292    |
+| time/               |          |
+|    episodes         | 340      |
+|    fps              | 221      |
+|    time_elapsed     | 335      |
+|    total_timesteps  | 74497    |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.238    |
+|    n_updates        | 64496    |
+----------------------------------
+----------------------------------
+| eval/               |          |
+|    mean_ep_length   | 89.2     |
+|    mean_reward      | -88.2    |
+| rollout/            |          |
+|    exploration_rate | 0.288    |
+| time/               |          |
+|    total_timesteps  | 75000    |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.0656   |
+|    n_updates        | 64999    |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 137      |
+|    ep_rew_mean      | -136     |
+|    exploration_rate | 0.281    |
+| time/               |          |
+|    episodes         | 350      |
+|    fps              | 220      |
+|    time_elapsed     | 343      |
+|    total_timesteps  | 75639    |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.221    |
+|    n_updates        | 65638    |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 134      |
+|    ep_rew_mean      | -133     |
+|    exploration_rate | 0.271    |
+| time/               |          |
+|    episodes         | 360      |
+|    fps              | 219      |
+|    time_elapsed     | 349      |
+|    total_timesteps  | 76731    |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.114    |
+|    n_updates        | 66730    |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 131      |
+|    ep_rew_mean      | -130     |
+|    exploration_rate | 0.261    |
+| time/               |          |
+|    episodes         | 370      |
+|    fps              | 219      |
+|    time_elapsed     | 355      |
+|    total_timesteps  | 77799    |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.288    |
+|    n_updates        | 67798    |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 128      |
+|    ep_rew_mean      | -127     |
+|    exploration_rate | 0.25     |
+| time/               |          |
+|    episodes         | 380      |
+|    fps              | 218      |
+|    time_elapsed     | 361      |
+|    total_timesteps  | 78934    |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.227    |
+|    n_updates        | 68933    |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 121      |
+|    ep_rew_mean      | -120     |
+|    exploration_rate | 0.24     |
+| time/               |          |
+|    episodes         | 390      |
+|    fps              | 217      |
+|    time_elapsed     | 367      |
+|    total_timesteps  | 79968    |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.267    |
+|    n_updates        | 69967    |
+----------------------------------
+----------------------------------
+| eval/               |          |
+|    mean_ep_length   | 87.9     |
+|    mean_reward      | -86.9    |
+| rollout/            |          |
+|    exploration_rate | 0.24     |
+| time/               |          |
+|    total_timesteps  | 80000    |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.297    |
+|    n_updates        | 69999    |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 118      |
+|    ep_rew_mean      | -117     |
+|    exploration_rate | 0.231    |
+| time/               |          |
+|    episodes         | 400      |
+|    fps              | 216      |
+|    time_elapsed     | 373      |
+|    total_timesteps  | 80944    |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.0991   |
+|    n_updates        | 70943    |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 117      |
+|    ep_rew_mean      | -116     |
+|    exploration_rate | 0.221    |
+| time/               |          |
+|    episodes         | 410      |
+|    fps              | 216      |
+|    time_elapsed     | 379      |
+|    total_timesteps  | 81995    |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.109    |
+|    n_updates        | 71994    |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 112      |
+|    ep_rew_mean      | -111     |
+|    exploration_rate | 0.212    |
+| time/               |          |
+|    episodes         | 420      |
+|    fps              | 215      |
+|    time_elapsed     | 384      |
+|    total_timesteps  | 82974    |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.377    |
+|    n_updates        | 72973    |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 109      |
+|    ep_rew_mean      | -108     |
+|    exploration_rate | 0.201    |
+| time/               |          |
+|    episodes         | 430      |
+|    fps              | 215      |
+|    time_elapsed     | 391      |
+|    total_timesteps  | 84106    |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.275    |
+|    n_updates        | 74105    |
+----------------------------------
+----------------------------------
+| eval/               |          |
+|    mean_ep_length   | 81.5     |
+|    mean_reward      | -80.5    |
+| rollout/            |          |
+|    exploration_rate | 0.193    |
+| time/               |          |
+|    total_timesteps  | 85000    |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.415    |
+|    n_updates        | 74999    |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 106      |
+|    ep_rew_mean      | -105     |
+|    exploration_rate | 0.191    |
+| time/               |          |
+|    episodes         | 440      |
+|    fps              | 214      |
+|    time_elapsed     | 397      |
+|    total_timesteps  | 85113    |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.377    |
+|    n_updates        | 75112    |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 104      |
+|    ep_rew_mean      | -103     |
+|    exploration_rate | 0.183    |
+| time/               |          |
+|    episodes         | 450      |
+|    fps              | 213      |
+|    time_elapsed     | 402      |
+|    total_timesteps  | 86039    |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.238    |
+|    n_updates        | 76038    |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 103      |
+|    ep_rew_mean      | -102     |
+|    exploration_rate | 0.173    |
+| time/               |          |
+|    episodes         | 460      |
+|    fps              | 213      |
+|    time_elapsed     | 408      |
+|    total_timesteps  | 87052    |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.421    |
+|    n_updates        | 77051    |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 103      |
+|    ep_rew_mean      | -102     |
+|    exploration_rate | 0.163    |
+| time/               |          |
+|    episodes         | 470      |
+|    fps              | 212      |
+|    time_elapsed     | 414      |
+|    total_timesteps  | 88127    |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.22     |
+|    n_updates        | 78126    |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 101      |
+|    ep_rew_mean      | -100     |
+|    exploration_rate | 0.154    |
+| time/               |          |
+|    episodes         | 480      |
+|    fps              | 212      |
+|    time_elapsed     | 419      |
+|    total_timesteps  | 89079    |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.196    |
+|    n_updates        | 79078    |
+----------------------------------
+----------------------------------
+| eval/               |          |
+|    mean_ep_length   | 88.2     |
+|    mean_reward      | -87.2    |
+| rollout/            |          |
+|    exploration_rate | 0.145    |
+| time/               |          |
+|    total_timesteps  | 90000    |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.233    |
+|    n_updates        | 79999    |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 101      |
+|    ep_rew_mean      | -100     |
+|    exploration_rate | 0.144    |
+| time/               |          |
+|    episodes         | 490      |
+|    fps              | 211      |
+|    time_elapsed     | 426      |
+|    total_timesteps  | 90098    |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.353    |
+|    n_updates        | 80097    |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 101      |
+|    ep_rew_mean      | -99.9    |
+|    exploration_rate | 0.135    |
+| time/               |          |
+|    episodes         | 500      |
+|    fps              | 211      |
+|    time_elapsed     | 431      |
+|    total_timesteps  | 91033    |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.224    |
+|    n_updates        | 81032    |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 100      |
+|    ep_rew_mean      | -99.1    |
+|    exploration_rate | 0.126    |
+| time/               |          |
+|    episodes         | 510      |
+|    fps              | 210      |
+|    time_elapsed     | 436      |
+|    total_timesteps  | 92003    |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.112    |
+|    n_updates        | 82002    |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 101      |
+|    ep_rew_mean      | -99.8    |
+|    exploration_rate | 0.116    |
+| time/               |          |
+|    episodes         | 520      |
+|    fps              | 210      |
+|    time_elapsed     | 442      |
+|    total_timesteps  | 93055    |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.107    |
+|    n_updates        | 83054    |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 99.6     |
+|    ep_rew_mean      | -98.6    |
+|    exploration_rate | 0.106    |
+| time/               |          |
+|    episodes         | 530      |
+|    fps              | 209      |
+|    time_elapsed     | 448      |
+|    total_timesteps  | 94068    |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.238    |
+|    n_updates        | 84067    |
+----------------------------------
+----------------------------------
+| eval/               |          |
+|    mean_ep_length   | 81.5     |
+|    mean_reward      | -80.5    |
+| rollout/            |          |
+|    exploration_rate | 0.0975   |
+| time/               |          |
+|    total_timesteps  | 95000    |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.344    |
+|    n_updates        | 84999    |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 99.8     |
+|    ep_rew_mean      | -98.8    |
+|    exploration_rate | 0.0966   |
+| time/               |          |
+|    episodes         | 540      |
+|    fps              | 209      |
+|    time_elapsed     | 454      |
+|    total_timesteps  | 95095    |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.0796   |
+|    n_updates        | 85094    |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 99.7     |
+|    ep_rew_mean      | -98.7    |
+|    exploration_rate | 0.0879   |
+| time/               |          |
+|    episodes         | 550      |
+|    fps              | 208      |
+|    time_elapsed     | 459      |
+|    total_timesteps  | 96011    |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.172    |
+|    n_updates        | 86010    |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 98.9     |
+|    ep_rew_mean      | -97.9    |
+|    exploration_rate | 0.079    |
+| time/               |          |
+|    episodes         | 560      |
+|    fps              | 208      |
+|    time_elapsed     | 464      |
+|    total_timesteps  | 96943    |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.245    |
+|    n_updates        | 86942    |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 98.3     |
+|    ep_rew_mean      | -97.3    |
+|    exploration_rate | 0.0694   |
+| time/               |          |
+|    episodes         | 570      |
+|    fps              | 208      |
+|    time_elapsed     | 470      |
+|    total_timesteps  | 97959    |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.176    |
+|    n_updates        | 87958    |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 97       |
+|    ep_rew_mean      | -96      |
+|    exploration_rate | 0.0616   |
+| time/               |          |
+|    episodes         | 580      |
+|    fps              | 208      |
+|    time_elapsed     | 474      |
+|    total_timesteps  | 98782    |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.23     |
+|    n_updates        | 88781    |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 95.5     |
+|    ep_rew_mean      | -94.5    |
+|    exploration_rate | 0.0534   |
+| time/               |          |
+|    episodes         | 590      |
+|    fps              | 207      |
+|    time_elapsed     | 479      |
+|    total_timesteps  | 99643    |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.223    |
+|    n_updates        | 89642    |
+----------------------------------
+----------------------------------
+| eval/               |          |
+|    mean_ep_length   | 78.4     |
+|    mean_reward      | -77.4    |
+| rollout/            |          |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    total_timesteps  | 100000   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.229    |
+|    n_updates        | 89999    |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 94.5     |
+|    ep_rew_mean      | -93.5    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 600      |
+|    fps              | 207      |
+|    time_elapsed     | 485      |
+|    total_timesteps  | 100485   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.112    |
+|    n_updates        | 90484    |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 93.9     |
+|    ep_rew_mean      | -92.9    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 610      |
+|    fps              | 206      |
+|    time_elapsed     | 490      |
+|    total_timesteps  | 101391   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.0746   |
+|    n_updates        | 91390    |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 91.9     |
+|    ep_rew_mean      | -90.9    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 620      |
+|    fps              | 206      |
+|    time_elapsed     | 494      |
+|    total_timesteps  | 102244   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.103    |
+|    n_updates        | 92243    |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 91.1     |
+|    ep_rew_mean      | -90.1    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 630      |
+|    fps              | 206      |
+|    time_elapsed     | 500      |
+|    total_timesteps  | 103180   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.0569   |
+|    n_updates        | 93179    |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 88.9     |
+|    ep_rew_mean      | -87.9    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 640      |
+|    fps              | 206      |
+|    time_elapsed     | 504      |
+|    total_timesteps  | 103986   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.223    |
+|    n_updates        | 93985    |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 88.6     |
+|    ep_rew_mean      | -87.6    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 650      |
+|    fps              | 205      |
+|    time_elapsed     | 509      |
+|    total_timesteps  | 104875   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.256    |
+|    n_updates        | 94874    |
+----------------------------------
+----------------------------------
+| eval/               |          |
+|    mean_ep_length   | 75.5     |
+|    mean_reward      | -74.5    |
+| rollout/            |          |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    total_timesteps  | 105000   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.132    |
+|    n_updates        | 94999    |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 88.1     |
+|    ep_rew_mean      | -87.1    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 660      |
+|    fps              | 205      |
+|    time_elapsed     | 515      |
+|    total_timesteps  | 105753   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.222    |
+|    n_updates        | 95752    |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 86.3     |
+|    ep_rew_mean      | -85.3    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 670      |
+|    fps              | 204      |
+|    time_elapsed     | 520      |
+|    total_timesteps  | 106589   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.206    |
+|    n_updates        | 96588    |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 86.4     |
+|    ep_rew_mean      | -85.4    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 680      |
+|    fps              | 204      |
+|    time_elapsed     | 524      |
+|    total_timesteps  | 107419   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.0618   |
+|    n_updates        | 97418    |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 86.2     |
+|    ep_rew_mean      | -85.2    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 690      |
+|    fps              | 205      |
+|    time_elapsed     | 527      |
+|    total_timesteps  | 108264   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.229    |
+|    n_updates        | 98263    |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 85.8     |
+|    ep_rew_mean      | -84.8    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 700      |
+|    fps              | 205      |
+|    time_elapsed     | 530      |
+|    total_timesteps  | 109068   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.126    |
+|    n_updates        | 99067    |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 85.4     |
+|    ep_rew_mean      | -84.4    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 710      |
+|    fps              | 206      |
+|    time_elapsed     | 533      |
+|    total_timesteps  | 109932   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.247    |
+|    n_updates        | 99931    |
+----------------------------------
+----------------------------------
+| eval/               |          |
+|    mean_ep_length   | 80.8     |
+|    mean_reward      | -79.8    |
+| rollout/            |          |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    total_timesteps  | 110000   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.298    |
+|    n_updates        | 99999    |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 84.9     |
+|    ep_rew_mean      | -83.9    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 720      |
+|    fps              | 206      |
+|    time_elapsed     | 536      |
+|    total_timesteps  | 110735   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.171    |
+|    n_updates        | 100734   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 84.7     |
+|    ep_rew_mean      | -83.7    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 730      |
+|    fps              | 206      |
+|    time_elapsed     | 539      |
+|    total_timesteps  | 111645   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.227    |
+|    n_updates        | 101644   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 85       |
+|    ep_rew_mean      | -84      |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 740      |
+|    fps              | 207      |
+|    time_elapsed     | 542      |
+|    total_timesteps  | 112484   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.169    |
+|    n_updates        | 102483   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 84.1     |
+|    ep_rew_mean      | -83.1    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 750      |
+|    fps              | 207      |
+|    time_elapsed     | 545      |
+|    total_timesteps  | 113288   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.107    |
+|    n_updates        | 103287   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 83.8     |
+|    ep_rew_mean      | -82.8    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 760      |
+|    fps              | 208      |
+|    time_elapsed     | 548      |
+|    total_timesteps  | 114130   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.139    |
+|    n_updates        | 104129   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 84.1     |
+|    ep_rew_mean      | -83.1    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 770      |
+|    fps              | 208      |
+|    time_elapsed     | 551      |
+|    total_timesteps  | 114995   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.214    |
+|    n_updates        | 104994   |
+----------------------------------
+----------------------------------
+| eval/               |          |
+|    mean_ep_length   | 80.4     |
+|    mean_reward      | -79.4    |
+| rollout/            |          |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    total_timesteps  | 115000   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.161    |
+|    n_updates        | 104999   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 84.2     |
+|    ep_rew_mean      | -83.2    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 780      |
+|    fps              | 208      |
+|    time_elapsed     | 555      |
+|    total_timesteps  | 115844   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.0796   |
+|    n_updates        | 105843   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 83.3     |
+|    ep_rew_mean      | -82.3    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 790      |
+|    fps              | 208      |
+|    time_elapsed     | 557      |
+|    total_timesteps  | 116591   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.126    |
+|    n_updates        | 106590   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 83.8     |
+|    ep_rew_mean      | -82.8    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 800      |
+|    fps              | 209      |
+|    time_elapsed     | 560      |
+|    total_timesteps  | 117445   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.379    |
+|    n_updates        | 107444   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 83.6     |
+|    ep_rew_mean      | -82.6    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 810      |
+|    fps              | 209      |
+|    time_elapsed     | 563      |
+|    total_timesteps  | 118295   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.191    |
+|    n_updates        | 108294   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 85.7     |
+|    ep_rew_mean      | -84.7    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 820      |
+|    fps              | 210      |
+|    time_elapsed     | 567      |
+|    total_timesteps  | 119305   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.0849   |
+|    n_updates        | 109304   |
+----------------------------------
+----------------------------------
+| eval/               |          |
+|    mean_ep_length   | 84       |
+|    mean_reward      | -83      |
+| rollout/            |          |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    total_timesteps  | 120000   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.195    |
+|    n_updates        | 109999   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 84.9     |
+|    ep_rew_mean      | -83.9    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 830      |
+|    fps              | 210      |
+|    time_elapsed     | 570      |
+|    total_timesteps  | 120136   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.228    |
+|    n_updates        | 110135   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 85.2     |
+|    ep_rew_mean      | -84.2    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 840      |
+|    fps              | 210      |
+|    time_elapsed     | 573      |
+|    total_timesteps  | 121003   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.0625   |
+|    n_updates        | 111002   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 85.8     |
+|    ep_rew_mean      | -84.8    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 850      |
+|    fps              | 211      |
+|    time_elapsed     | 576      |
+|    total_timesteps  | 121864   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.116    |
+|    n_updates        | 111863   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 85.1     |
+|    ep_rew_mean      | -84.1    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 860      |
+|    fps              | 211      |
+|    time_elapsed     | 579      |
+|    total_timesteps  | 122640   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.13     |
+|    n_updates        | 112639   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 84.5     |
+|    ep_rew_mean      | -83.5    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 870      |
+|    fps              | 211      |
+|    time_elapsed     | 582      |
+|    total_timesteps  | 123448   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.155    |
+|    n_updates        | 113447   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 85.3     |
+|    ep_rew_mean      | -84.3    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 880      |
+|    fps              | 211      |
+|    time_elapsed     | 586      |
+|    total_timesteps  | 124379   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.14     |
+|    n_updates        | 114378   |
+----------------------------------
+----------------------------------
+| eval/               |          |
+|    mean_ep_length   | 90.8     |
+|    mean_reward      | -89.8    |
+| rollout/            |          |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    total_timesteps  | 125000   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.13     |
+|    n_updates        | 114999   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 86.5     |
+|    ep_rew_mean      | -85.5    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 890      |
+|    fps              | 211      |
+|    time_elapsed     | 591      |
+|    total_timesteps  | 125238   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.146    |
+|    n_updates        | 115237   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 86.9     |
+|    ep_rew_mean      | -85.9    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 900      |
+|    fps              | 212      |
+|    time_elapsed     | 594      |
+|    total_timesteps  | 126139   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.218    |
+|    n_updates        | 116138   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 87.3     |
+|    ep_rew_mean      | -86.3    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 910      |
+|    fps              | 212      |
+|    time_elapsed     | 597      |
+|    total_timesteps  | 127028   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.322    |
+|    n_updates        | 117027   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 85.1     |
+|    ep_rew_mean      | -84.1    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 920      |
+|    fps              | 213      |
+|    time_elapsed     | 599      |
+|    total_timesteps  | 127811   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.218    |
+|    n_updates        | 117810   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 85.3     |
+|    ep_rew_mean      | -84.3    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 930      |
+|    fps              | 213      |
+|    time_elapsed     | 602      |
+|    total_timesteps  | 128664   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.0982   |
+|    n_updates        | 118663   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 85.2     |
+|    ep_rew_mean      | -84.2    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 940      |
+|    fps              | 213      |
+|    time_elapsed     | 605      |
+|    total_timesteps  | 129524   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.0976   |
+|    n_updates        | 119523   |
+----------------------------------
+----------------------------------
+| eval/               |          |
+|    mean_ep_length   | 75.5     |
+|    mean_reward      | -74.5    |
+| rollout/            |          |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    total_timesteps  | 130000   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.139    |
+|    n_updates        | 119999   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 85.7     |
+|    ep_rew_mean      | -84.7    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 950      |
+|    fps              | 213      |
+|    time_elapsed     | 609      |
+|    total_timesteps  | 130435   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.138    |
+|    n_updates        | 120434   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 86       |
+|    ep_rew_mean      | -85      |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 960      |
+|    fps              | 214      |
+|    time_elapsed     | 612      |
+|    total_timesteps  | 131241   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.0517   |
+|    n_updates        | 121240   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 86.7     |
+|    ep_rew_mean      | -85.7    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 970      |
+|    fps              | 214      |
+|    time_elapsed     | 615      |
+|    total_timesteps  | 132114   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.103    |
+|    n_updates        | 122113   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 86.2     |
+|    ep_rew_mean      | -85.2    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 980      |
+|    fps              | 215      |
+|    time_elapsed     | 618      |
+|    total_timesteps  | 132998   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.196    |
+|    n_updates        | 122997   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 86       |
+|    ep_rew_mean      | -85      |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 990      |
+|    fps              | 215      |
+|    time_elapsed     | 621      |
+|    total_timesteps  | 133843   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.197    |
+|    n_updates        | 123842   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 86       |
+|    ep_rew_mean      | -85      |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 1000     |
+|    fps              | 215      |
+|    time_elapsed     | 624      |
+|    total_timesteps  | 134742   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.108    |
+|    n_updates        | 124741   |
+----------------------------------
+----------------------------------
+| eval/               |          |
+|    mean_ep_length   | 83.9     |
+|    mean_reward      | -82.9    |
+| rollout/            |          |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    total_timesteps  | 135000   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.0295   |
+|    n_updates        | 124999   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 85.6     |
+|    ep_rew_mean      | -84.6    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 1010     |
+|    fps              | 215      |
+|    time_elapsed     | 628      |
+|    total_timesteps  | 135592   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.025    |
+|    n_updates        | 125591   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 86.8     |
+|    ep_rew_mean      | -85.8    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 1020     |
+|    fps              | 216      |
+|    time_elapsed     | 631      |
+|    total_timesteps  | 136493   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.0838   |
+|    n_updates        | 126492   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 86.6     |
+|    ep_rew_mean      | -85.6    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 1030     |
+|    fps              | 216      |
+|    time_elapsed     | 634      |
+|    total_timesteps  | 137326   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.212    |
+|    n_updates        | 127325   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 86.3     |
+|    ep_rew_mean      | -85.3    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 1040     |
+|    fps              | 216      |
+|    time_elapsed     | 636      |
+|    total_timesteps  | 138155   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.0972   |
+|    n_updates        | 128154   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 86.3     |
+|    ep_rew_mean      | -85.3    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 1050     |
+|    fps              | 217      |
+|    time_elapsed     | 640      |
+|    total_timesteps  | 139065   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.143    |
+|    n_updates        | 129064   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 87.4     |
+|    ep_rew_mean      | -86.4    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 1060     |
+|    fps              | 217      |
+|    time_elapsed     | 643      |
+|    total_timesteps  | 139978   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.119    |
+|    n_updates        | 129977   |
+----------------------------------
+----------------------------------
+| eval/               |          |
+|    mean_ep_length   | 85.8     |
+|    mean_reward      | -84.8    |
+| rollout/            |          |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    total_timesteps  | 140000   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.247    |
+|    n_updates        | 129999   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 87.3     |
+|    ep_rew_mean      | -86.3    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 1070     |
+|    fps              | 217      |
+|    time_elapsed     | 646      |
+|    total_timesteps  | 140845   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.186    |
+|    n_updates        | 130844   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 86.8     |
+|    ep_rew_mean      | -85.8    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 1080     |
+|    fps              | 218      |
+|    time_elapsed     | 649      |
+|    total_timesteps  | 141677   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.102    |
+|    n_updates        | 131676   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 87.7     |
+|    ep_rew_mean      | -86.7    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 1090     |
+|    fps              | 218      |
+|    time_elapsed     | 652      |
+|    total_timesteps  | 142611   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.111    |
+|    n_updates        | 132610   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 87.2     |
+|    ep_rew_mean      | -86.2    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 1100     |
+|    fps              | 218      |
+|    time_elapsed     | 655      |
+|    total_timesteps  | 143465   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.105    |
+|    n_updates        | 133464   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 87.3     |
+|    ep_rew_mean      | -86.3    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 1110     |
+|    fps              | 219      |
+|    time_elapsed     | 658      |
+|    total_timesteps  | 144326   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.0531   |
+|    n_updates        | 134325   |
+----------------------------------
+----------------------------------
+| eval/               |          |
+|    mean_ep_length   | 79.8     |
+|    mean_reward      | -78.8    |
+| rollout/            |          |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    total_timesteps  | 145000   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.0571   |
+|    n_updates        | 134999   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 86.5     |
+|    ep_rew_mean      | -85.5    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 1120     |
+|    fps              | 219      |
+|    time_elapsed     | 662      |
+|    total_timesteps  | 145146   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.0642   |
+|    n_updates        | 135145   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 86.7     |
+|    ep_rew_mean      | -85.7    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 1130     |
+|    fps              | 219      |
+|    time_elapsed     | 665      |
+|    total_timesteps  | 146000   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.12     |
+|    n_updates        | 135999   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 88.1     |
+|    ep_rew_mean      | -87.1    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 1140     |
+|    fps              | 219      |
+|    time_elapsed     | 668      |
+|    total_timesteps  | 146967   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.0554   |
+|    n_updates        | 136966   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 87.2     |
+|    ep_rew_mean      | -86.2    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 1150     |
+|    fps              | 220      |
+|    time_elapsed     | 671      |
+|    total_timesteps  | 147784   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.0791   |
+|    n_updates        | 137783   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 87.2     |
+|    ep_rew_mean      | -86.2    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 1160     |
+|    fps              | 220      |
+|    time_elapsed     | 674      |
+|    total_timesteps  | 148702   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.054    |
+|    n_updates        | 138701   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 87.5     |
+|    ep_rew_mean      | -86.5    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 1170     |
+|    fps              | 220      |
+|    time_elapsed     | 677      |
+|    total_timesteps  | 149597   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.0528   |
+|    n_updates        | 139596   |
+----------------------------------
+----------------------------------
+| eval/               |          |
+|    mean_ep_length   | 78.8     |
+|    mean_reward      | -77.8    |
+| rollout/            |          |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    total_timesteps  | 150000   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.0765   |
+|    n_updates        | 139999   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 88.6     |
+|    ep_rew_mean      | -87.6    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 1180     |
+|    fps              | 220      |
+|    time_elapsed     | 681      |
+|    total_timesteps  | 150536   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.0556   |
+|    n_updates        | 140535   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 88.2     |
+|    ep_rew_mean      | -87.2    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 1190     |
+|    fps              | 221      |
+|    time_elapsed     | 684      |
+|    total_timesteps  | 151428   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.219    |
+|    n_updates        | 141427   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 87.5     |
+|    ep_rew_mean      | -86.5    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 1200     |
+|    fps              | 221      |
+|    time_elapsed     | 686      |
+|    total_timesteps  | 152211   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.0707   |
+|    n_updates        | 142210   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 87.3     |
+|    ep_rew_mean      | -86.3    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 1210     |
+|    fps              | 221      |
+|    time_elapsed     | 689      |
+|    total_timesteps  | 153059   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.0879   |
+|    n_updates        | 143058   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 88       |
+|    ep_rew_mean      | -87      |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 1220     |
+|    fps              | 222      |
+|    time_elapsed     | 692      |
+|    total_timesteps  | 153943   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.0616   |
+|    n_updates        | 143942   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 88       |
+|    ep_rew_mean      | -87      |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 1230     |
+|    fps              | 222      |
+|    time_elapsed     | 695      |
+|    total_timesteps  | 154800   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.0945   |
+|    n_updates        | 144799   |
+----------------------------------
+----------------------------------
+| eval/               |          |
+|    mean_ep_length   | 76       |
+|    mean_reward      | -75      |
+| rollout/            |          |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    total_timesteps  | 155000   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.187    |
+|    n_updates        | 144999   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 86.5     |
+|    ep_rew_mean      | -85.5    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 1240     |
+|    fps              | 222      |
+|    time_elapsed     | 699      |
+|    total_timesteps  | 155613   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.214    |
+|    n_updates        | 145612   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 86.6     |
+|    ep_rew_mean      | -85.6    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 1250     |
+|    fps              | 222      |
+|    time_elapsed     | 702      |
+|    total_timesteps  | 156440   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.159    |
+|    n_updates        | 146439   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 86.8     |
+|    ep_rew_mean      | -85.8    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 1260     |
+|    fps              | 223      |
+|    time_elapsed     | 705      |
+|    total_timesteps  | 157379   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.127    |
+|    n_updates        | 147378   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 86.4     |
+|    ep_rew_mean      | -85.4    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 1270     |
+|    fps              | 223      |
+|    time_elapsed     | 708      |
+|    total_timesteps  | 158238   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.107    |
+|    n_updates        | 148237   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 85.7     |
+|    ep_rew_mean      | -84.7    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 1280     |
+|    fps              | 223      |
+|    time_elapsed     | 711      |
+|    total_timesteps  | 159102   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.0862   |
+|    n_updates        | 149101   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 84.8     |
+|    ep_rew_mean      | -83.8    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 1290     |
+|    fps              | 223      |
+|    time_elapsed     | 714      |
+|    total_timesteps  | 159911   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.0702   |
+|    n_updates        | 149910   |
+----------------------------------
+----------------------------------
+| eval/               |          |
+|    mean_ep_length   | 77.2     |
+|    mean_reward      | -76.2    |
+| rollout/            |          |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    total_timesteps  | 160000   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.078    |
+|    n_updates        | 149999   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 85.5     |
+|    ep_rew_mean      | -84.5    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 1300     |
+|    fps              | 223      |
+|    time_elapsed     | 718      |
+|    total_timesteps  | 160758   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.0881   |
+|    n_updates        | 150757   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 85.6     |
+|    ep_rew_mean      | -84.6    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 1310     |
+|    fps              | 224      |
+|    time_elapsed     | 721      |
+|    total_timesteps  | 161615   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.0417   |
+|    n_updates        | 151614   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 84.9     |
+|    ep_rew_mean      | -83.9    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 1320     |
+|    fps              | 224      |
+|    time_elapsed     | 724      |
+|    total_timesteps  | 162436   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.0535   |
+|    n_updates        | 152435   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 84.5     |
+|    ep_rew_mean      | -83.5    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 1330     |
+|    fps              | 224      |
+|    time_elapsed     | 726      |
+|    total_timesteps  | 163245   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.0922   |
+|    n_updates        | 153244   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 84.7     |
+|    ep_rew_mean      | -83.7    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 1340     |
+|    fps              | 224      |
+|    time_elapsed     | 729      |
+|    total_timesteps  | 164078   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.165    |
+|    n_updates        | 154077   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 85.4     |
+|    ep_rew_mean      | -84.4    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 1350     |
+|    fps              | 225      |
+|    time_elapsed     | 732      |
+|    total_timesteps  | 164980   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.165    |
+|    n_updates        | 154979   |
+----------------------------------
+----------------------------------
+| eval/               |          |
+|    mean_ep_length   | 80.8     |
+|    mean_reward      | -79.8    |
+| rollout/            |          |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    total_timesteps  | 165000   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.0379   |
+|    n_updates        | 154999   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 84.3     |
+|    ep_rew_mean      | -83.3    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 1360     |
+|    fps              | 225      |
+|    time_elapsed     | 736      |
+|    total_timesteps  | 165806   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.0992   |
+|    n_updates        | 155805   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 83.9     |
+|    ep_rew_mean      | -82.9    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 1370     |
+|    fps              | 225      |
+|    time_elapsed     | 739      |
+|    total_timesteps  | 166624   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.0603   |
+|    n_updates        | 156623   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 83.5     |
+|    ep_rew_mean      | -82.5    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 1380     |
+|    fps              | 225      |
+|    time_elapsed     | 742      |
+|    total_timesteps  | 167448   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.101    |
+|    n_updates        | 157447   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 83.4     |
+|    ep_rew_mean      | -82.4    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 1390     |
+|    fps              | 225      |
+|    time_elapsed     | 745      |
+|    total_timesteps  | 168254   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.0494   |
+|    n_updates        | 158253   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 83.2     |
+|    ep_rew_mean      | -82.2    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 1400     |
+|    fps              | 226      |
+|    time_elapsed     | 748      |
+|    total_timesteps  | 169083   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.109    |
+|    n_updates        | 159082   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 83.4     |
+|    ep_rew_mean      | -82.4    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 1410     |
+|    fps              | 226      |
+|    time_elapsed     | 751      |
+|    total_timesteps  | 169951   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.0901   |
+|    n_updates        | 159950   |
+----------------------------------
+----------------------------------
+| eval/               |          |
+|    mean_ep_length   | 79.7     |
+|    mean_reward      | -78.7    |
+| rollout/            |          |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    total_timesteps  | 170000   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.0933   |
+|    n_updates        | 159999   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 82.6     |
+|    ep_rew_mean      | -81.6    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 1420     |
+|    fps              | 226      |
+|    time_elapsed     | 754      |
+|    total_timesteps  | 170696   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.165    |
+|    n_updates        | 160695   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 83.2     |
+|    ep_rew_mean      | -82.2    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 1430     |
+|    fps              | 226      |
+|    time_elapsed     | 757      |
+|    total_timesteps  | 171561   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.0623   |
+|    n_updates        | 161560   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 83.9     |
+|    ep_rew_mean      | -82.9    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 1440     |
+|    fps              | 226      |
+|    time_elapsed     | 760      |
+|    total_timesteps  | 172470   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.14     |
+|    n_updates        | 162469   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 83.4     |
+|    ep_rew_mean      | -82.4    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 1450     |
+|    fps              | 226      |
+|    time_elapsed     | 763      |
+|    total_timesteps  | 173324   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.232    |
+|    n_updates        | 163323   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 83.2     |
+|    ep_rew_mean      | -82.2    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 1460     |
+|    fps              | 227      |
+|    time_elapsed     | 766      |
+|    total_timesteps  | 174121   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.215    |
+|    n_updates        | 164120   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 83       |
+|    ep_rew_mean      | -82      |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 1470     |
+|    fps              | 227      |
+|    time_elapsed     | 768      |
+|    total_timesteps  | 174925   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.0537   |
+|    n_updates        | 164924   |
+----------------------------------
+----------------------------------
+| eval/               |          |
+|    mean_ep_length   | 85.5     |
+|    mean_reward      | -84.5    |
+| rollout/            |          |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    total_timesteps  | 175000   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.039    |
+|    n_updates        | 164999   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 82.7     |
+|    ep_rew_mean      | -81.7    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 1480     |
+|    fps              | 227      |
+|    time_elapsed     | 772      |
+|    total_timesteps  | 175718   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.0917   |
+|    n_updates        | 165717   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 82.7     |
+|    ep_rew_mean      | -81.7    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 1490     |
+|    fps              | 227      |
+|    time_elapsed     | 775      |
+|    total_timesteps  | 176527   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.0298   |
+|    n_updates        | 166526   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 82.5     |
+|    ep_rew_mean      | -81.5    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 1500     |
+|    fps              | 228      |
+|    time_elapsed     | 777      |
+|    total_timesteps  | 177329   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.109    |
+|    n_updates        | 167328   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 82       |
+|    ep_rew_mean      | -81      |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 1510     |
+|    fps              | 228      |
+|    time_elapsed     | 780      |
+|    total_timesteps  | 178152   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.0382   |
+|    n_updates        | 168151   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 83.1     |
+|    ep_rew_mean      | -82.1    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 1520     |
+|    fps              | 228      |
+|    time_elapsed     | 783      |
+|    total_timesteps  | 179002   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.0715   |
+|    n_updates        | 169001   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 82.5     |
+|    ep_rew_mean      | -81.5    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 1530     |
+|    fps              | 228      |
+|    time_elapsed     | 786      |
+|    total_timesteps  | 179811   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.0989   |
+|    n_updates        | 169810   |
+----------------------------------
+----------------------------------
+| eval/               |          |
+|    mean_ep_length   | 77.7     |
+|    mean_reward      | -76.7    |
+| rollout/            |          |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    total_timesteps  | 180000   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.207    |
+|    n_updates        | 169999   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 81.5     |
+|    ep_rew_mean      | -80.5    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 1540     |
+|    fps              | 228      |
+|    time_elapsed     | 789      |
+|    total_timesteps  | 180618   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.0858   |
+|    n_updates        | 170617   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 81       |
+|    ep_rew_mean      | -80      |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 1550     |
+|    fps              | 229      |
+|    time_elapsed     | 791      |
+|    total_timesteps  | 181424   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.131    |
+|    n_updates        | 171423   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 81.7     |
+|    ep_rew_mean      | -80.7    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 1560     |
+|    fps              | 229      |
+|    time_elapsed     | 794      |
+|    total_timesteps  | 182295   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.0452   |
+|    n_updates        | 172294   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 83.1     |
+|    ep_rew_mean      | -82.1    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 1570     |
+|    fps              | 229      |
+|    time_elapsed     | 797      |
+|    total_timesteps  | 183233   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.282    |
+|    n_updates        | 173232   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 83.3     |
+|    ep_rew_mean      | -82.3    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 1580     |
+|    fps              | 229      |
+|    time_elapsed     | 800      |
+|    total_timesteps  | 184044   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.0243   |
+|    n_updates        | 174043   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 83.8     |
+|    ep_rew_mean      | -82.8    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 1590     |
+|    fps              | 230      |
+|    time_elapsed     | 803      |
+|    total_timesteps  | 184908   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.0625   |
+|    n_updates        | 174907   |
+----------------------------------
+----------------------------------
+| eval/               |          |
+|    mean_ep_length   | 73.7     |
+|    mean_reward      | -72.7    |
+| rollout/            |          |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    total_timesteps  | 185000   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.17     |
+|    n_updates        | 174999   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 84.6     |
+|    ep_rew_mean      | -83.6    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 1600     |
+|    fps              | 230      |
+|    time_elapsed     | 807      |
+|    total_timesteps  | 185793   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.189    |
+|    n_updates        | 175792   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 84.8     |
+|    ep_rew_mean      | -83.8    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 1610     |
+|    fps              | 230      |
+|    time_elapsed     | 809      |
+|    total_timesteps  | 186629   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.0727   |
+|    n_updates        | 176628   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 84.4     |
+|    ep_rew_mean      | -83.4    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 1620     |
+|    fps              | 230      |
+|    time_elapsed     | 812      |
+|    total_timesteps  | 187443   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.0824   |
+|    n_updates        | 177442   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 85.2     |
+|    ep_rew_mean      | -84.2    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 1630     |
+|    fps              | 230      |
+|    time_elapsed     | 815      |
+|    total_timesteps  | 188333   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.119    |
+|    n_updates        | 178332   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 85.5     |
+|    ep_rew_mean      | -84.5    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 1640     |
+|    fps              | 231      |
+|    time_elapsed     | 818      |
+|    total_timesteps  | 189167   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.0566   |
+|    n_updates        | 179166   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 85.3     |
+|    ep_rew_mean      | -84.3    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 1650     |
+|    fps              | 231      |
+|    time_elapsed     | 820      |
+|    total_timesteps  | 189950   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.0207   |
+|    n_updates        | 179949   |
+----------------------------------
+----------------------------------
+| eval/               |          |
+|    mean_ep_length   | 83.3     |
+|    mean_reward      | -82.3    |
+| rollout/            |          |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    total_timesteps  | 190000   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.014    |
+|    n_updates        | 179999   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 84.9     |
+|    ep_rew_mean      | -83.9    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 1660     |
+|    fps              | 231      |
+|    time_elapsed     | 824      |
+|    total_timesteps  | 190784   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.0441   |
+|    n_updates        | 180783   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 83.2     |
+|    ep_rew_mean      | -82.2    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 1670     |
+|    fps              | 231      |
+|    time_elapsed     | 826      |
+|    total_timesteps  | 191552   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.0371   |
+|    n_updates        | 181551   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 83.4     |
+|    ep_rew_mean      | -82.4    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 1680     |
+|    fps              | 231      |
+|    time_elapsed     | 829      |
+|    total_timesteps  | 192388   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.0736   |
+|    n_updates        | 182387   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 83.4     |
+|    ep_rew_mean      | -82.4    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 1690     |
+|    fps              | 232      |
+|    time_elapsed     | 832      |
+|    total_timesteps  | 193251   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.153    |
+|    n_updates        | 183250   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 82.8     |
+|    ep_rew_mean      | -81.8    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 1700     |
+|    fps              | 232      |
+|    time_elapsed     | 835      |
+|    total_timesteps  | 194070   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.101    |
+|    n_updates        | 184069   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 83.2     |
+|    ep_rew_mean      | -82.2    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 1710     |
+|    fps              | 232      |
+|    time_elapsed     | 837      |
+|    total_timesteps  | 194948   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.0687   |
+|    n_updates        | 184947   |
+----------------------------------
+----------------------------------
+| eval/               |          |
+|    mean_ep_length   | 78.7     |
+|    mean_reward      | -77.7    |
+| rollout/            |          |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    total_timesteps  | 195000   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.0794   |
+|    n_updates        | 184999   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 83.5     |
+|    ep_rew_mean      | -82.5    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 1720     |
+|    fps              | 232      |
+|    time_elapsed     | 841      |
+|    total_timesteps  | 195791   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.0328   |
+|    n_updates        | 185790   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 83.2     |
+|    ep_rew_mean      | -82.2    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 1730     |
+|    fps              | 232      |
+|    time_elapsed     | 844      |
+|    total_timesteps  | 196653   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.0718   |
+|    n_updates        | 186652   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 83.2     |
+|    ep_rew_mean      | -82.2    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 1740     |
+|    fps              | 233      |
+|    time_elapsed     | 846      |
+|    total_timesteps  | 197484   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.0246   |
+|    n_updates        | 187483   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 83.3     |
+|    ep_rew_mean      | -82.3    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 1750     |
+|    fps              | 233      |
+|    time_elapsed     | 849      |
+|    total_timesteps  | 198285   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.0749   |
+|    n_updates        | 188284   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 83.2     |
+|    ep_rew_mean      | -82.2    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 1760     |
+|    fps              | 233      |
+|    time_elapsed     | 852      |
+|    total_timesteps  | 199106   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.13     |
+|    n_updates        | 189105   |
+----------------------------------
+----------------------------------
+| rollout/            |          |
+|    ep_len_mean      | 83.8     |
+|    ep_rew_mean      | -82.8    |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    episodes         | 1770     |
+|    fps              | 233      |
+|    time_elapsed     | 854      |
+|    total_timesteps  | 199929   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.0503   |
+|    n_updates        | 189928   |
+----------------------------------
+----------------------------------
+| eval/               |          |
+|    mean_ep_length   | 74       |
+|    mean_reward      | -73      |
+| rollout/            |          |
+|    exploration_rate | 0.05     |
+| time/               |          |
+|    total_timesteps  | 200000   |
+| train/              |          |
+|    learning_rate    | 0.0005   |
+|    loss             | 0.144    |
+|    n_updates        | 189999   |
+----------------------------------
+[P4_PER_Dueling_Double seed=5123] done. eval mean=-76.45 +/- 11.12

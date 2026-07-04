@@ -16,8 +16,6 @@ dependencies = [
     "torch>=2.12.1",
 ]
 
-# --- torch desde el índice CPU de PyTorch (build CPU, más ligera; para Acrobot
-#     entrenamos en CPU). Reproducir el entorno con `uv sync`.
 [[tool.uv.index]]
 name = "pytorch-cpu"
 url = "https://download.pytorch.org/whl/cpu"

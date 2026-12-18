@@ -1,0 +1,27 @@
+[project]
+name = "acrobot-keras-rl2"
+version = "1.0.0"
+description = "DQN, Double DQN and Dueling Double DQN on Acrobot-v1 with Keras-RL2"
+requires-python = "==3.10.*"
+# Keras-RL2 is unmaintained and only works with this exact stack.
+dependencies = [
+    "gym==0.25.2",
+    "keras==2.12.0",
+    "keras-rl2==1.0.5",
+    "numpy==1.23.5",
+    "pygame==2.5.2",
+    "tensorflow==2.12.0",
+    # On these platforms "tensorflow" is an empty shell around the real package, which
+    # the cross-platform lock file does not pick up by itself.
+    "tensorflow-intel==2.12.0; sys_platform == 'win32'",
+    "tensorflow-macos==2.12.0; sys_platform == 'darwin' and platform_machine == 'arm64'",
+]
+
+[tool.uv]
+package = false
+# Some TensorFlow 2.12 dependencies stopped shipping wheels for these platforms, so the
+# lock file must look for versions that still have them.
+required-environments = [
+    "sys_platform == 'win32' and platform_machine == 'AMD64'",
+    "sys_platform == 'linux' and platform_machine == 'x86_64'",
+]

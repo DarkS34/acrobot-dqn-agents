@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.vscode/
+.idea/
+
+# By-products of a training run that the analysis does not need
+results/**/checkpoint
+results/**/progress.*
+results/**/train.log

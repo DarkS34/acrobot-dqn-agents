@@ -1,0 +1,30 @@
+{
+  "env_id": "Acrobot-v1",
+  "reward_threshold": -100,
+  "total_steps": 200000,
+  "seeds": [123, 1123, 2123, 3123, 4123, 5123],
+  "eval_every": 5000,
+  "eval_episodes": 20,
+  "test_episodes": 100,
+  "hyperparameters": {
+    "learning_rate": 5e-4,
+    "buffer_size": 50000,
+    "warmup_steps": 10000,
+    "batch_size": 32,
+    "target_tau": 0.01,
+    "gamma": 0.99,
+    "epsilon_start": 1.0,
+    "epsilon_end": 0.05,
+    "epsilon_decay_steps": 100000
+  },
+  "variants": {
+    "P1_DQN_base": "DQN",
+    "P2_Double_DQN": "Double DQN",
+    "P3_Dueling_Double_DQN": "Dueling Double DQN",
+    "P4_PER_Dueling_Double": "PER + Dueling Double DQN"
+  },
+  "backends": {
+    "keras_rl2": ["P1_DQN_base", "P2_Double_DQN", "P3_Dueling_Double_DQN"],
+    "sb3": ["P1_DQN_base", "P2_Double_DQN", "P3_Dueling_Double_DQN", "P4_PER_Dueling_Double"]
+  }
+}
